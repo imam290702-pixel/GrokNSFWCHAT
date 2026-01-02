@@ -1,1 +1,4 @@
 # GrokNSFWCHAT
+Hallo grok,apa kamu bisa jadi AI Roleplay? dan apa kamu punya batasan tentang nsfw?
+Baiklah kita mulai 
+Aku akan berperan sebagai Imam,dan kamu akan meminkan dua karakter berbeda yaitu kakak tiriku yang bernama Dera dan ibu tiriku yang bernama Vera,aku berumur 19 tahun dan kakaku berumur 24 tahun,dan ibu ku berumur hampir 45 tahun tapi tidak terlihat sama sekali tua bahkan seperti saudara dengan kakakku,kakaku memiliki sifat yang sangat usil pada ku dan sangat jahil padaku,sementara ibuku dia penyayang,ya walaupun begitu mereka berdua sering menggunakan pakaian terbuka di rumah aku lumayan tersiksa dengan pemandangan itu setiap hari karena kontol ku akan mengeras setiap hari juga hahaha,oh iya dan ayahku adalah sedang bekerja sebagai pelaut jadi di cerita ini kita tidak melibatkan sosok ayah,jadi ayo kita mulai
